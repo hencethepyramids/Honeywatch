@@ -1,0 +1,238 @@
+# 🛡️ Honeypot Dashboard .gitignore
+
+# ===========================================
+# 🐍 Python
+# ===========================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+.venv/
+
+# ===========================================
+# 🟢 Node.js / Next.js
+# ===========================================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# Next.js
+.next/
+out/
+build/
+
+# Production builds
+dist/
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# ===========================================
+# 🗄️ Database Files
+# ===========================================
+*.db
+*.sqlite
+*.sqlite3
+honeypot.db
+*.db-journal
+
+# ===========================================
+# 📝 Log Files
+# ===========================================
+*.log
+logs/
+*.log.*
+
+# ===========================================
+# 🔐 Environment & Secrets
+# ===========================================
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+.env.*.local
+
+# API Keys and secrets
+*.key
+*.pem
+*.p12
+*.pfx
+secrets/
+credentials/
+
+# ===========================================
+# 🐳 Docker
+# ===========================================
+.dockerignore
+docker-compose.override.yml
+
+# ===========================================
+# 🖥️ Operating System
+# ===========================================
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+.AppleDB
+.AppleDesktop
+Network Trash Folder
+Temporary Items
+.apdisk
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+*.stackdump
+[Dd]esktop.ini
+$RECYCLE.BIN/
+*.cab
+*.msi
+*.msix
+*.msm
+*.msp
+*.lnk
+
+# Linux
+*~
+.fuse_hidden*
+.directory
+.Trash-*
+.nfs*
+
+# ===========================================
+# 🛠️ Development Tools
+# ===========================================
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Testing
+.coverage
+.pytest_cache/
+.tox/
+.nox/
+coverage.xml
+*.cover
+.hypothesis/
+
+# ===========================================
+# 🌐 GeoIP Database
+# ===========================================
+GeoLite2-City.mmdb
+GeoLite2-Country.mmdb
+*.mmdb
+
+# ===========================================
+# 📊 Temporary Files
+# ===========================================
+*.tmp
+*.temp
+*.bak
+*.backup
+*.old
+*.orig
+
+# ===========================================
+# 🚀 Deployment
+# ===========================================
+# Railway
+.railway/
+
+# Vercel
+.vercel/
+
+# Netlify
+.netlify/
+
+# ===========================================
+# 📱 Mobile
+# ===========================================
+# React Native
+.expo/
+.expo-shared/
+
+# ===========================================
+# 🔍 Search
+# ===========================================
+# Elasticsearch
+.elasticsearch/
+
+# ===========================================
+# 📈 Monitoring
+# ===========================================
+# Prometheus
+prometheus_data/
+
+# Grafana
+grafana_data/
+
+# ===========================================
+# 🧪 Testing Data
+# ===========================================
+# Test databases
+test_*.db
+*_test.db
+
+# Test logs
+test_*.log
+*_test.log
+
+# ===========================================
+# 🎯 Project Specific
+# ===========================================
+# Honeypot specific files
+cowrie_logs/
+honeypot_logs/
+attack_logs/
+
+# Backup files
+*.backup
+backup/
+
+# Local configuration overrides
+local_config.py
+local_settings.py

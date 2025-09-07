@@ -1,0 +1,34 @@
+version: '3.8'
+
+services:
+  cowrie:
+    image: cowrie/cowrie:latest
+    container_name: cowrie-honeypot
+    ports:
+      - "2222:2222"  # SSH port
+      - "2223:2223"  # Telnet port
+    volumes:
+      - ./cowrie-data:/home/cowrie/cowrie/var
+      - ./cowrie.cfg:/home/cowrie/cowrie/etc/cowrie.cfg
+    environment:
+      - COWRIE_JSON_LOG=true
+    restart: unless-stopped
+    networks:
+      - honeypot-network
+
+  log-forwarder:
+    build: .
+    container_name: log-forwarder
+    depends_on:
+      - cowrie
+    environment:
+      - API_URL=http://host.docker.internal:8000/logs
+    volumes:
+      - ./cowrie-data:/var/log/cowrie:ro
+    restart: unless-stopped
+    networks:
+      - honeypot-network
+
+networks:
+  honeypot-network:
+    driver: bridge
